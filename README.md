@@ -8,7 +8,7 @@
 > 面向 AI 重度开发者、外贸团队与跨境社媒运营的开源 **浏览器环境一致性自检 + 新号 72 小时冷启动防封打卡 + 软路由硬件多 WiFi 隔离规划 + 本地 OS 环境巡检 Python CLI**。
 
 🔗 **在线免安装自检工具（GitHub Pages 纯本地运行，零网络请求/零上报）**: https://wanhelove-max.github.io/wanhe-global-ops-env-kit/  
-🌐 **WANHE AI 官网（安心静默家宽 / TikTok 直播专线 / 软路由硬件一体化套餐）**: http://18.116.36.90/network-env/ · https://wanhe.info
+🌐 **WANHE AI 官网（安心静默家宽 / TikTok 直播专线 / 软路由硬件一体化套餐）**: https://ai.wanhe.info/network-env/ · https://wanhe.info
 
 ---
 
